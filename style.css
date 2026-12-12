@@ -1,0 +1,44 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: black;
+  color: white;
+  margin: 20px;
+    font-size: 40px;
+}
+
+.my-work {
+  
+  text-align: center;
+    border: 3px solid #3498db;
+  padding: 15px; 
+
+}
+
+.work-card {
+  background-color: darkslategray;
+  color: lightblue;
+  border: solid;
+  padding: 10px 20px;
+  font-size: 85px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.body1 {
+  background-color: darkslategray;
+  color: lightblue;
+  border: none;
+  padding: 10px 20px;
+  font-size: 85px;
+  cursor: pointer;
+  border-radius: 5px;
+  text-align: center;
+
+}
+.body2 {
+
+  
+}
+.body3 {
+
+  
+}
